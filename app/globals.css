@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/plus-jakarta-sans/800.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+
+:root {
+  --blue:        #2563EB;
+  --blue-light:  #60A5FA;
+  --navy:        #1E3A5F;
+  --slate-light: #F8FAFC;
+  --slate-dark:  #0F172A;
+  --white:       #FFFFFF;
+  --red:         #EF4444;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--slate-light);
+  color: var(--slate-dark);
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
